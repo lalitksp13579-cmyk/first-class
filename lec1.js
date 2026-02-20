@@ -24,6 +24,8 @@
 
  // WHO is introduce a changing :  git config -- global user.name ' your name'
  // git config --global user.email 'your email'
+ // Puch your code to remote server // git push
+ 
 
  // TO CHECK EXISTING BRANCH 
  // 1> Git branch : to create a new branch 
