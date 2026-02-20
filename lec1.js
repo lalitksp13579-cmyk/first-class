@@ -19,11 +19,21 @@
 // Step 1  initialize empty git responsitry 
 // Step 2  convert the local changes to staged changes
 //  git add file path (any file )
-// git add. (single file)
+// git add . (single file)
  // COMMIT   git commit -m  in message
 
  // WHO is introduce a changing :  git config -- global user.name ' your name'
  // git config --global user.email 'your email'
+
+ // TO CHECK EXISTING BRANCH 
+ // 1> Git branch : to create a new branch 
+ // 2> "Branch Name" is "GIT BRANCH"
+ 
+ 
+ // single command to make a new branch
+  // Git checkout -b "Branch name"
+
+ 
 
 
 
